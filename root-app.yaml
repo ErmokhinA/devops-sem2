@@ -7,8 +7,8 @@ spec:
   project: default
   source:
     repoURL: https://github.com/makinoharafan1/devops-sem2.git
-    targetRevision: HEAD
-    path: apps/guestbook
+    targetRevision: lab3/etherpad
+    path: apps/etherpad
   destination:
     server: https://kubernetes.default.svc
     namespace: argocd
