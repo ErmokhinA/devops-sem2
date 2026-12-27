@@ -23,7 +23,7 @@ spec:
             - host: etherpad.cluster.k8s
             paths:
               - path: /
-                pathType: Prefix
+              pathType: Prefix
         env:
           - name: NODE_ENV
             value: production
